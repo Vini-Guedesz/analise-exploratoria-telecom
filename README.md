@@ -6,7 +6,9 @@
 [![Acessar Google Sheets](https://img.shields.io/badge/Google_Sheets-MediumSeaGreen?style=flat&logo=googlesheets&logoColor=white)](https://docs.google.com/spreadsheets/d/1UJtkBhO8jlAJ9qLwHlqQeHK_xF_Ns7XepPC6M14oTGU/edit?usp=sharing)
 
 **Membros da Equipe:**
-- Marcos Vinícius Guedes dos Santos
+- MARCOS VINICIUS GUEDES DOS SANTOS
+- BARBARA MORAIS DOS SANTOS
+- JOÃO VÍTOR DA SILVA SOUSA
 
 ## ❓ Perguntas de Investigação
 1. **Qual equipe é a mais eficiente em tempo de resposta e qual possui mais gargalos?**
